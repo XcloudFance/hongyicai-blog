@@ -1,0 +1,77 @@
+---
+title: '2025 Wrapup - Another dramatic year.'
+description: ''
+tags: ['Wrapup', 'Research', 'Computer Vision']
+pubDate: 'Feb 15 2026'
+heroImage: '../../assets/blogs/ANN/cover.jpg'
+---
+
+import BlogImage from '../../components/BlogImage.astro';
+import kdTreeImg from '../../assets/blogs/ANN/kd.png';
+import knnImg from '../../assets/blogs/ANN/knn.png';
+import skiplistImg from '../../assets/blogs/ANN/skiplist.png';
+
+## Experience
+CNY is around the corner.
+As a lot of things happened in 2025, I will try to list them down in this section with timeline.
+
+
+> January: Data-centric AI - Less is more.  
+
+This is a rather interesting topic I would say. My understanding in DCAI is: if the data is not enough, then make it more; If the data is noisy, then make it less.
+
+I finalized my two works even though only one of them were accepted in EMNLP 2025, and the other one is still under review of ACL 26. I was screwed by ACL template and restriction twice. So this year I literally got a paper desk-rejected twice for no reason. My luck is kind of making my research career tough.
+
+
+
+> April: A fool got his first academic paper published in fool's day.
+
+Exactly, in 1st April, I got my first acceptance of paper, IJCNN 2025, which I did in the 2nd year of bachelor myself and my friend Mahdinur (he would continously stick around the entire my year lol.)
+
+I have been rejected so many times in 2024, and finally got a place to settle my paper. Honestly at this moment I start feeling hopes from research. With no one is teaching and guiding, so many problems that I have overcomed, it finally pays me off!
+
+
+
+> May: AutoDebias - NeurIPS submission failed in half way. ICANN Acceptance
+
+Even though we managed to somewhat hack into UM DICC, the supercomputer computation center in Universiti Malaya, we took a lot of time on check and try for our method. 
+This is a paper that we used for removing the nuanced biases from injected Text-to-Image diffusion models. It spotlights more on `unlearning` or `removing` concepts from a model.
+
+But, things did not go well as we wished. DICC was down for almost 2 weeks before the deadline of NeurIPS 2025, so we failed to make it through.
+
+By the way I also got my second paper accepted. It was just an one-month trial to help me understand all research procedures. I start feeling like I am making money to my hobby - Publishing papers.
+
+Now it is time to say quality should be over quantity. It is the time to see through the hard parts.
+
+> July & August: Joined as a research assistant in Shanghai Jiaotong University - MINT Lab. Also EMNLP 2025 Accepted.
+
+This month, autodebias also got rejected from AAAI 26, as I think it would be a great opportunity to tranform my entire writing. It looked a little bit controversial. And also I learned it is always not so bad to make a reduction instead of inclduing everything in my mind. 
+
+
+Last but not least, my Low-Confidence Gold (LCG) was accepted in EMNLP finally. This is a method that I designed for building up efficient instruction tuning datasets.
+It requires only 6k to achieve higher performance than the original fullset. If you are interested, you can go to my homepage and find it in my publication / preprint session.
+
+> September: This blog was deployed. 
+
+This is a small milestone I just brought in haha.
+
+
+> 2026 January: got stuck in Thailand & CVPR 26 Review Score
+
+Dramatically in 2025 Feb I was travelling in Bangkok. Then I stepped on this land again by driving with my friends. Then accidents happened. Our car was flashing oil pressure light and we did not have the gut to drive it back (even though we still did eventually.)
+
+CVPR 26 released its score. It was quite good. This post is published after CVPR final results. So I would just point out it was Autodebias, the work that I have been digging on throughout the year, finally got a place to settle. And it will be my first CCF-A Paper, at least that is what I believed when I am writing this paragraph :)
+
+Let's see how life goes and wraps up.
+
+
+## Side Hustle: Setting up US overseas shopping internet in Malaysia
+
+I thought it would be a easy money. Turned it out it struggled me a while.
+
+The requirement was quite straightforward but Apple is fucking us up by its security. They randomly switch MAC Address even if I set it to be static or whatever the mode is. The reason I care about it is we split different US public IPs by identifying their mac address to proxy. Therefore, ideally all devices are taking exclusively different United States residential IPs. But apple just would not sit for one MAC address.
+
+Solution was brutal. I manually wrote a program to save dnsmasq ip address to mac address hardcodes in storage by checking if devices have modified their MAC or not. If it was a temporal modification, then do not apply the hardcode yet. Once they settled this device for a long term, then we let the program set IP binded with this MAC.
+
+
+
